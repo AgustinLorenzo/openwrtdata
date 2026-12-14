@@ -1,5 +1,5 @@
 Package: base-files
-Version: 1~5ea584f
+Version: 1~1bb077f
 Depends: busybox, fstools, fwtool, jsonfilter, libc, netifd, openwrt-keyring, procd, procd-seccomp, ubi-utils, ucode, ucode-mod-digest, ucode-mod-fs, usign
 Provides: base-files-any
 Source: feeds/base/base-files
@@ -20,7 +20,7 @@ Section: net
 URL: https://matt.ucc.asn.au/dropbear/
 CPE-ID: cpe:/a:dropbear_ssh_project:dropbear_ssh
 Architecture: aarch64_cortex-a53
-Installed-Size: 307372
+Installed-Size: 309308
 Description: A small SSH2 server/client designed for small memory environments.
 
 Package: fstools

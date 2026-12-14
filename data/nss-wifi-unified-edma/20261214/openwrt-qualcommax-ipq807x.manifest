@@ -1,8 +1,6 @@
 apk-openssl - 3.0.5-r5
-ath10k-board-qca9887 - 20261124-r4
-ath10k-firmware-qca9887 - 20261124-r4
 ath11k-firmware-ipq8074 - 20261124-r4
-base-files - 1~5ea584f
+base-files - 1~1bb077f
 busybox - 1.38.0-r7
 ca-bundle - 20260816-r2
 cgi-io - 2026.07.21~31cb3c89-r1
@@ -25,7 +23,6 @@ gre - 13
 hostapd-common - 2026.12.03~96e58eab-r4
 htop - 3.5.3-r1
 ip-full - 7.3.0-r1
-ipq-wifi-xiaomi_ax3600 - 2026.11.16~c832ed2c-r1
 iptables-mod-conntrack-extra - 1.8.10-r3
 iw - 6.17-r1
 jansson4 - 2.15.1-r1
@@ -33,7 +30,6 @@ jshn - 2026.11.27~18441876-r1
 jsonfilter - 2026.03.16~b9034210-r1
 kernel - 7.3.8~0d01819c1e555ed6e9cad9a3c03d6257-r1
 kmod-ath - 7.3.8.7.2-r21
-kmod-ath10k-smallbuffers - 7.3.8.7.2-r21
 kmod-ath11k - 7.3.8.7.2-r21
 kmod-ath11k-ahb - 7.3.8.7.2-r21
 kmod-cfg80211 - 7.3.8.7.2-r21
@@ -65,6 +61,8 @@ kmod-fs-ext4 - 7.3.8-r1
 kmod-gpio-button-hotplug - 7.3.8-r7
 kmod-gre - 7.3.8-r1
 kmod-gre6 - 7.3.8-r1
+kmod-hwmon-core - 7.3.8-r1
+kmod-i2c-core - 7.3.8-r1
 kmod-ifb - 7.3.8-r1
 kmod-ip6-tunnel - 7.3.8-r1
 kmod-ipt-conntrack - 7.3.8-r1
@@ -272,5 +270,5 @@ wifi-scripts - 1.0-r6
 wifischedule - 1.1.0-r0
 wireguard-tools - 1.0.20260223-r4
 wireless-regdb - 2026.09.03-r1
-wpad-basic-openssl - 2026.12.03~96e58eab-r4
+wpad-openssl - 2026.12.03~96e58eab-r4
 zlib - 2.3.3-r2
