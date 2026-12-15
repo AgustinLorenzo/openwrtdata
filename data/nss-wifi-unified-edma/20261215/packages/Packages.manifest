@@ -1,0 +1,1499 @@
+Package: base-files
+Version: 1~4dc9889b
+Depends: busybox, fstools, fwtool, jsonfilter, libc, netifd, openwrt-keyring, procd, procd-seccomp, ubi-utils, ucode, ucode-mod-digest, ucode-mod-fs, usign
+Provides: base-files-any
+Source: feeds/base/base-files
+License: GPL-2.0
+Section: base
+URL: https://openwrt.org/
+Architecture: aarch64_cortex-a53
+Installed-Size: 231247
+Description: This package contains a base filesystem and system scripts for OpenWrt.
+
+Package: dropbear
+Version: 2026.95-r1
+Depends: libc
+Provides: dropbear-any
+Source: feeds/base/network/services/dropbear
+License: MIT
+Section: net
+URL: https://matt.ucc.asn.au/dropbear/
+CPE-ID: cpe:/a:dropbear_ssh_project:dropbear_ssh
+Architecture: aarch64_cortex-a53
+Installed-Size: 309308
+Description: A small SSH2 server/client designed for small memory environments.
+
+Package: fstools
+Version: 2026.11.28~b5f65a44-r1
+Depends: libc, ubi-utils, ubox
+Provides: fstools-any
+Source: feeds/base/system/fstools
+License: GPL-2.0
+Section: base
+Maintainer: John Crispin <john@phrozen.org>
+Architecture: aarch64_cortex-a53
+Installed-Size: 46032
+Description: OpenWrt filesystem tools
+
+Package: fwtool
+Version: 2025.10.03~04cd252e-r1
+Depends: libc
+Provides: fwtool-any
+Source: feeds/base/system/fwtool
+License: GPL-2.0
+Section: utils
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: aarch64_cortex-a53
+Installed-Size: 8500
+Description: Utility for appending and extracting firmware metadata and signatures
+
+Package: ipq-wifi-redmi_ax6
+Version: 2026.12.12~54a48d96-r1
+Depends: libc
+Provides: ipq-wifi-redmi_ax6-any
+Source: feeds/base/firmware/ipq-wifi
+Section: firmware
+Architecture: aarch64_cortex-a53
+Installed-Size: 131234
+Description: The Redmi AX6 requires board-specific, reference ("cal") data that is not yet present in the upstream wireless firmware distribution. This package supplies board-2.bin file(s) that, in the interim, overwrite those supplied by the ath10k-firmware-* packages. This is package is only necessary for the Redmi AX6. Do not install it for any other device!
+
+Package: ipq-wifi-xiaomi_ax3600
+Version: 2026.12.12~54a48d96-r1
+Depends: libc
+Provides: ipq-wifi-xiaomi_ax3600-any
+Source: feeds/base/firmware/ipq-wifi
+Section: firmware
+Architecture: aarch64_cortex-a53
+Installed-Size: 133560
+Description: The Xiaomi AX3600 requires board-specific, reference ("cal") data that is not yet present in the upstream wireless firmware distribution. This package supplies board-2.bin file(s) that, in the interim, overwrite those supplied by the ath10k-firmware-* packages. This is package is only necessary for the Xiaomi AX3600. Do not install it for any other device!
+
+Package: ipq-wifi-xiaomi_ax9000
+Version: 2026.12.12~54a48d96-r1
+Depends: libc
+Provides: ipq-wifi-xiaomi_ax9000-any
+Source: feeds/base/firmware/ipq-wifi
+Section: firmware
+Architecture: aarch64_cortex-a53
+Installed-Size: 264798
+Description: The Xiaomi AX9000 requires board-specific, reference ("cal") data that is not yet present in the upstream wireless firmware distribution. This package supplies board-2.bin file(s) that, in the interim, overwrite those supplied by the ath10k-firmware-* packages. This is package is only necessary for the Xiaomi AX9000. Do not install it for any other device!
+
+Package: iptables-mod-conntrack-extra
+Version: 1.8.10-r3
+Depends: kmod-ipt-conntrack-extra, libc, libxtables12
+Provides: iptables-mod-conntrack-extra-any
+Source: feeds/base/network/utils/iptables
+License: GPL-2.0
+Section: net
+URL: https://netfilter.org/
+CPE-ID: cpe:/a:netfilter:iptables
+Architecture: aarch64_cortex-a53
+Installed-Size: 46518
+Description: Extra iptables extensions for connection tracking. Matches: - connbytes - connlimit - connmark - recent - helper Targets: - CONNMARK
+
+Package: kernel
+Version: 7.3.9~0d01819c1e555ed6e9cad9a3c03d6257-r1
+Depends: libc
+Provides: kernel-any
+Source: feeds/base/kernel/linux
+License: GPL-2.0-only
+Section: sys
+URL: https://www.kernel.org/
+CPE-ID: cpe:/o:linux:linux_kernel
+Architecture: aarch64_cortex-a53
+Installed-Size: 56884
+Description: Virtual kernel package
+
+Package: kmod-ath
+Version: 7.3.9.7.2-r22
+Depends: kernel=7.3.9~0d01819c1e555ed6e9cad9a3c03d6257-r1, kmod-mac80211
+Provides: kmod-ath-any
+Source: feeds/base/kernel/mac80211
+License: GPL-2.0-only
+Section: kernel
+URL: https://wireless.wiki.kernel.org/
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: aarch64_cortex-a53
+Installed-Size: 37914
+Description: This module contains some common parts needed by Atheros Wireless drivers.
+
+Package: kmod-ath10k
+Version: 7.3.9.7.2-r22
+Depends: kernel=7.3.9~0d01819c1e555ed6e9cad9a3c03d6257-r1, kmod-ath
+Provides: kmod-ath10k-any
+Source: feeds/base/kernel/mac80211
+License: GPL-2.0-only
+Section: kernel
+URL: https://wireless.wiki.kernel.org/en/users/drivers/ath10k
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: aarch64_cortex-a53
+Installed-Size: 674437
+Description: This module adds support for wireless adapters based on Atheros IEEE 802.11ac family of chipsets. For now only PCI is supported.
+
+Package: kmod-ath10k-smallbuffers
+Version: 7.3.9.7.2-r22
+Depends: kernel=7.3.9~0d01819c1e555ed6e9cad9a3c03d6257-r1, kmod-ath
+Provides: kmod-ath10k-any, kmod-ath10k-smallbuffers-any
+Source: feeds/base/kernel/mac80211
+License: GPL-2.0-only
+Section: kernel
+URL: https://wireless.wiki.kernel.org/en/users/drivers/ath10k
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: aarch64_cortex-a53
+Installed-Size: 674498
+Description: Atheros 802.11ac wireless cards support (small buffers for low-RAM devices)
+
+Package: kmod-ath11k
+Version: 7.3.9.7.2-r22
+Depends: kernel=7.3.9~0d01819c1e555ed6e9cad9a3c03d6257-r1, kmod-mac80211, kmod-nss-wifi-drv, kmod-qcom-qmi-helpers
+Provides: kmod-ath11k-any
+Source: feeds/base/kernel/mac80211
+License: GPL-2.0-only
+Section: kernel
+URL: https://wireless.wiki.kernel.org/en/users/drivers/ath11k
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: aarch64_cortex-a53
+Installed-Size: 800837
+Description: This module adds support for Qualcomm Technologies 802.11ax family of chipsets.
+
+Package: kmod-ath11k-ahb
+Version: 7.3.9.7.2-r22
+Depends: kernel=7.3.9~0d01819c1e555ed6e9cad9a3c03d6257-r1, kmod-ath11k, kmod-qrtr-smd
+Provides: kmod-ath11k-ahb-any
+Source: feeds/base/kernel/mac80211
+License: GPL-2.0-only
+Section: kernel
+URL: https://wireless.wiki.kernel.org/en/users/drivers/ath11k
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: aarch64_cortex-a53
+Installed-Size: 32041
+Description: This module adds support for Qualcomm Technologies 802.11ax family of chipsets with AHB bus.
+
+Package: kmod-ath11k-pci
+Version: 7.3.9.7.2-r22
+Depends: kernel=7.3.9~0d01819c1e555ed6e9cad9a3c03d6257-r1, kmod-ath11k, kmod-qrtr-mhi
+Provides: kmod-ath11k-pci-any
+Source: feeds/base/kernel/mac80211
+License: GPL-2.0-only
+Section: kernel
+URL: https://wireless.wiki.kernel.org/en/users/drivers/ath11k
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: aarch64_cortex-a53
+Installed-Size: 31113
+Description: This module adds support for Qualcomm Technologies 802.11ax family of chipsets with PCI bus.
+
+Package: kmod-cfg80211
+Version: 7.3.9.7.2-r22
+Depends: iw, kernel=7.3.9~0d01819c1e555ed6e9cad9a3c03d6257-r1, wifi-scripts, wireless-regdb
+Provides: kmod-cfg80211-any
+Source: feeds/base/kernel/mac80211
+License: GPL-2.0-only
+Section: kernel
+URL: https://wireless.wiki.kernel.org/
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: aarch64_cortex-a53
+Installed-Size: 646540
+Description: cfg80211 is the Linux wireless LAN (802.11) configuration API.
+
+Package: kmod-crypto-aead
+Version: 7.3.9-r1
+Depends: kernel=7.3.9~0d01819c1e555ed6e9cad9a3c03d6257-r1, kmod-crypto-null
+Provides: kmod-crypto-aead-any
+Source: feeds/base/kernel/linux
+License: GPL-2.0-only
+Section: kernel
+CPE-ID: cpe:/o:linux:linux_kernel
+Architecture: aarch64_cortex-a53
+Installed-Size: 70
+Description: CryptoAPI AEAD support
+
+Package: kmod-crypto-ccm
+Version: 7.3.9-r1
+Depends: kernel=7.3.9~0d01819c1e555ed6e9cad9a3c03d6257-r1, kmod-crypto-aead, kmod-crypto-ctr
+Provides: kmod-crypto-ccm-any
+Source: feeds/base/kernel/linux
+License: GPL-2.0-only
+Section: kernel
+CPE-ID: cpe:/o:linux:linux_kernel
+Architecture: aarch64_cortex-a53
+Installed-Size: 8757
+Description: Support for Counter with CBC MAC (CCM)
+
+Package: kmod-crypto-cmac
+Version: 7.3.9-r1
+Depends: kernel=7.3.9~0d01819c1e555ed6e9cad9a3c03d6257-r1, kmod-crypto-hash
+Provides: kmod-crypto-cmac-any
+Source: feeds/base/kernel/linux
+License: GPL-2.0-only
+Section: kernel
+CPE-ID: cpe:/o:linux:linux_kernel
+Architecture: aarch64_cortex-a53
+Installed-Size: 6702
+Description: Support for Cipher-based Message Authentication Code (CMAC)
+
+Package: kmod-crypto-crc32c
+Version: 7.3.9-r1
+Depends: kernel=7.3.9~0d01819c1e555ed6e9cad9a3c03d6257-r1, kmod-crypto-hash
+Provides: kmod-crypto-crc32c-any
+Source: feeds/base/kernel/linux
+License: GPL-2.0-only
+Section: kernel
+CPE-ID: cpe:/o:linux:linux_kernel
+Architecture: aarch64_cortex-a53
+Installed-Size: 5005
+Description: CRC32c CRC module
+
+Package: kmod-crypto-ctr
+Version: 7.3.9-r1
+Depends: kernel=7.3.9~0d01819c1e555ed6e9cad9a3c03d6257-r1, kmod-crypto-manager, kmod-crypto-seqiv
+Provides: kmod-crypto-ctr-any
+Source: feeds/base/kernel/linux
+License: GPL-2.0-only
+Section: kernel
+CPE-ID: cpe:/o:linux:linux_kernel
+Architecture: aarch64_cortex-a53
+Installed-Size: 16245
+Description: Counter Mode CryptoAPI module
+
+Package: kmod-crypto-gcm
+Version: 7.3.9-r1
+Depends: kernel=7.3.9~0d01819c1e555ed6e9cad9a3c03d6257-r1, kmod-crypto-ctr, kmod-crypto-ghash, kmod-crypto-null
+Provides: kmod-crypto-gcm-any
+Source: feeds/base/kernel/linux
+License: GPL-2.0-only
+Section: kernel
+CPE-ID: cpe:/o:linux:linux_kernel
+Architecture: aarch64_cortex-a53
+Installed-Size: 33
+Description: GCM/GMAC CryptoAPI module
+
+Package: kmod-crypto-geniv
+Version: 7.3.9-r1
+Depends: kernel=7.3.9~0d01819c1e555ed6e9cad9a3c03d6257-r1, kmod-crypto-aead, kmod-crypto-rng
+Provides: kmod-crypto-geniv-any
+Source: feeds/base/kernel/linux
+License: GPL-2.0-only
+Section: kernel
+CPE-ID: cpe:/o:linux:linux_kernel
+Architecture: aarch64_cortex-a53
+Installed-Size: 5425
+Description: CryptoAPI Shared IV generator
+
+Package: kmod-crypto-gf128
+Version: 7.3.9-r1
+Depends: kernel=7.3.9~0d01819c1e555ed6e9cad9a3c03d6257-r1
+Provides: kmod-crypto-gf128-any
+Source: feeds/base/kernel/linux
+License: GPL-2.0-only
+Section: kernel
+CPE-ID: cpe:/o:linux:linux_kernel
+Architecture: aarch64_cortex-a53
+Installed-Size: 6375
+Description: GF(2^128) multiplication functions CryptoAPI module
+
+Package: kmod-crypto-ghash
+Version: 7.3.9-r1
+Depends: kernel=7.3.9~0d01819c1e555ed6e9cad9a3c03d6257-r1, kmod-crypto-gf128, kmod-crypto-hash
+Provides: kmod-crypto-ghash-any
+Source: feeds/base/kernel/linux
+License: GPL-2.0-only
+Section: kernel
+CPE-ID: cpe:/o:linux:linux_kernel
+Architecture: aarch64_cortex-a53
+Installed-Size: 12831
+Description: GHASH digest CryptoAPI module
+
+Package: kmod-crypto-hash
+Version: 7.3.9-r1
+Depends: kernel=7.3.9~0d01819c1e555ed6e9cad9a3c03d6257-r1
+Provides: kmod-crypto-hash-any
+Source: feeds/base/kernel/linux
+License: GPL-2.0-only
+Section: kernel
+CPE-ID: cpe:/o:linux:linux_kernel
+Architecture: aarch64_cortex-a53
+Installed-Size: 77
+Description: CryptoAPI hash support
+
+Package: kmod-crypto-hmac
+Version: 7.3.9-r1
+Depends: kernel=7.3.9~0d01819c1e555ed6e9cad9a3c03d6257-r1, kmod-crypto-hash, kmod-crypto-manager
+Provides: kmod-crypto-hmac-any
+Source: feeds/base/kernel/linux
+License: GPL-2.0-only
+Section: kernel
+CPE-ID: cpe:/o:linux:linux_kernel
+Architecture: aarch64_cortex-a53
+Installed-Size: 13158
+Description: HMAC digest CryptoAPI module
+
+Package: kmod-crypto-kpp
+Version: 7.3.9-r1
+Depends: kernel=7.3.9~0d01819c1e555ed6e9cad9a3c03d6257-r1
+Provides: kmod-crypto-kpp-any
+Source: feeds/base/kernel/linux
+License: GPL-2.0-only
+Section: kernel
+CPE-ID: cpe:/o:linux:linux_kernel
+Architecture: aarch64_cortex-a53
+Installed-Size: 1
+Description: Key-agreement Protocol Primitives
+
+Package: kmod-crypto-lib-chacha20
+Version: 7.3.9-r1
+Depends: kernel=7.3.9~0d01819c1e555ed6e9cad9a3c03d6257-r1
+Provides: kmod-crypto-lib-chacha20-any
+Source: feeds/base/kernel/linux
+License: GPL-2.0-only
+Section: kernel
+CPE-ID: cpe:/o:linux:linux_kernel
+Architecture: aarch64_cortex-a53
+Installed-Size: 9544
+Description: ChaCha library interface
+
+Package: kmod-crypto-lib-chacha20poly1305
+Version: 7.3.9-r1
+Depends: kernel=7.3.9~0d01819c1e555ed6e9cad9a3c03d6257-r1, kmod-crypto-lib-chacha20, kmod-crypto-lib-poly1305
+Provides: kmod-crypto-lib-chacha20poly1305-any
+Source: feeds/base/kernel/linux
+License: GPL-2.0-only
+Section: kernel
+CPE-ID: cpe:/o:linux:linux_kernel
+Architecture: aarch64_cortex-a53
+Installed-Size: 9610
+Description: ChaCha20-Poly1305 AEAD support (8-byte nonce library version)
+
+Package: kmod-crypto-lib-curve25519
+Version: 7.3.9-r1
+Depends: kernel=7.3.9~0d01819c1e555ed6e9cad9a3c03d6257-r1, kmod-crypto-kpp
+Provides: kmod-crypto-lib-curve25519-any
+Source: feeds/base/kernel/linux
+License: GPL-2.0-only
+Section: kernel
+CPE-ID: cpe:/o:linux:linux_kernel
+Architecture: aarch64_cortex-a53
+Installed-Size: 27444
+Description: Curve25519 scalar multiplication library
+
+Package: kmod-crypto-lib-poly1305
+Version: 7.3.9-r1
+Depends: kernel=7.3.9~0d01819c1e555ed6e9cad9a3c03d6257-r1, kmod-crypto-hash
+Provides: kmod-crypto-lib-poly1305-any
+Source: feeds/base/kernel/linux
+License: GPL-2.0-only
+Section: kernel
+CPE-ID: cpe:/o:linux:linux_kernel
+Architecture: aarch64_cortex-a53
+Installed-Size: 10130
+Description: Poly1305 library interface
+
+Package: kmod-crypto-manager
+Version: 7.3.9-r1
+Depends: kernel=7.3.9~0d01819c1e555ed6e9cad9a3c03d6257-r1, kmod-crypto-aead, kmod-crypto-hash
+Provides: kmod-crypto-manager-any
+Source: feeds/base/kernel/linux
+License: GPL-2.0-only
+Section: kernel
+CPE-ID: cpe:/o:linux:linux_kernel
+Architecture: aarch64_cortex-a53
+Installed-Size: 81
+Description: CryptoAPI algorithm manager
+
+Package: kmod-crypto-null
+Version: 7.3.9-r1
+Depends: kernel=7.3.9~0d01819c1e555ed6e9cad9a3c03d6257-r1, kmod-crypto-hash
+Provides: kmod-crypto-null-any
+Source: feeds/base/kernel/linux
+License: GPL-2.0-only
+Section: kernel
+CPE-ID: cpe:/o:linux:linux_kernel
+Architecture: aarch64_cortex-a53
+Installed-Size: 42
+Description: Null CryptoAPI module
+
+Package: kmod-crypto-rng
+Version: 7.3.9-r1
+Depends: kernel=7.3.9~0d01819c1e555ed6e9cad9a3c03d6257-r1, kmod-crypto-hash, kmod-crypto-hmac, kmod-crypto-sha3, kmod-crypto-sha512
+Provides: kmod-crypto-rng-any
+Source: feeds/base/kernel/linux
+License: GPL-2.0-only
+Section: kernel
+CPE-ID: cpe:/o:linux:linux_kernel
+Architecture: aarch64_cortex-a53
+Installed-Size: 19667
+Description: CryptoAPI random number generation
+
+Package: kmod-crypto-seqiv
+Version: 7.3.9-r1
+Depends: kernel=7.3.9~0d01819c1e555ed6e9cad9a3c03d6257-r1, kmod-crypto-aead, kmod-crypto-geniv, kmod-crypto-rng
+Provides: kmod-crypto-seqiv-any
+Source: feeds/base/kernel/linux
+License: GPL-2.0-only
+Section: kernel
+CPE-ID: cpe:/o:linux:linux_kernel
+Architecture: aarch64_cortex-a53
+Installed-Size: 5817
+Description: CryptoAPI Sequence Number IV Generator
+
+Package: kmod-crypto-sha1
+Version: 7.3.9-r1
+Depends: kernel=7.3.9~0d01819c1e555ed6e9cad9a3c03d6257-r1, kmod-crypto-hash
+Provides: kmod-crypto-sha1-any
+Source: feeds/base/kernel/linux
+License: GPL-2.0-only
+Section: kernel
+CPE-ID: cpe:/o:linux:linux_kernel
+Architecture: aarch64_cortex-a53
+Installed-Size: 35
+Description: SHA1 digest CryptoAPI module
+
+Package: kmod-crypto-sha256
+Version: 7.3.9-r1
+Depends: kernel=7.3.9~0d01819c1e555ed6e9cad9a3c03d6257-r1, kmod-crypto-hash
+Provides: kmod-crypto-sha256-any
+Source: feeds/base/kernel/linux
+License: GPL-2.0-only
+Section: kernel
+CPE-ID: cpe:/o:linux:linux_kernel
+Architecture: aarch64_cortex-a53
+Installed-Size: 39
+Description: SHA224 SHA256 digest CryptoAPI module
+
+Package: kmod-crypto-sha3
+Version: 7.3.9-r1
+Depends: kernel=7.3.9~0d01819c1e555ed6e9cad9a3c03d6257-r1, kmod-crypto-hash
+Provides: kmod-crypto-sha3-any
+Source: feeds/base/kernel/linux
+License: GPL-2.0-only
+Section: kernel
+CPE-ID: cpe:/o:linux:linux_kernel
+Architecture: aarch64_cortex-a53
+Installed-Size: 20796
+Description: SHA3 digest CryptoAPI module
+
+Package: kmod-crypto-sha512
+Version: 7.3.9-r1
+Depends: kernel=7.3.9~0d01819c1e555ed6e9cad9a3c03d6257-r1, kmod-crypto-hash
+Provides: kmod-crypto-sha512-any
+Source: feeds/base/kernel/linux
+License: GPL-2.0-only
+Section: kernel
+CPE-ID: cpe:/o:linux:linux_kernel
+Architecture: aarch64_cortex-a53
+Installed-Size: 33876
+Description: SHA512 digest CryptoAPI module
+
+Package: kmod-fs-ext4
+Version: 7.3.9-r1
+Depends: kernel=7.3.9~0d01819c1e555ed6e9cad9a3c03d6257-r1, kmod-crypto-crc32c, kmod-crypto-hash, kmod-lib-crc16
+Provides: kmod-fs-ext4-any
+Source: feeds/base/kernel/linux
+License: GPL-2.0-only
+Section: kernel
+CPE-ID: cpe:/o:linux:linux_kernel
+Architecture: aarch64_cortex-a53
+Installed-Size: 891855
+Description: Kernel module for EXT4 filesystem support
+
+Package: kmod-gpio-button-hotplug
+Version: 7.3.9-r8
+Depends: kernel=7.3.9~0d01819c1e555ed6e9cad9a3c03d6257-r1
+Provides: kmod-gpio-button-hotplug-any
+Source: feeds/base/kernel/gpio-button-hotplug
+License: GPL-2.0
+Section: kernel
+Architecture: aarch64_cortex-a53
+Installed-Size: 18431
+Description: This is a replacement for the following in-kernel drivers: 1) gpio_keys (KEYBOARD_GPIO) 2) gpio_keys_polled (KEYBOARD_GPIO_POLLED) Instead of generating input events (like in-kernel drivers do) it generates uevent-s and broadcasts them. This allows disabling input subsystem which is an overkill for OpenWrt simple needs.
+
+Package: kmod-gre
+Version: 7.3.9-r1
+Depends: kernel=7.3.9~0d01819c1e555ed6e9cad9a3c03d6257-r1, kmod-iptunnel
+Provides: kmod-gre-any
+Source: feeds/base/kernel/linux
+License: GPL-2.0-only
+Section: kernel
+CPE-ID: cpe:/o:linux:linux_kernel
+Architecture: aarch64_cortex-a53
+Installed-Size: 40288
+Description: Generic Routing Encapsulation support
+
+Package: kmod-gre6
+Version: 7.3.9-r1
+Depends: kernel=7.3.9~0d01819c1e555ed6e9cad9a3c03d6257-r1, kmod-gre, kmod-ip6-tunnel, kmod-iptunnel
+Provides: kmod-gre6-any
+Source: feeds/base/kernel/linux
+License: GPL-2.0-only
+Section: kernel
+CPE-ID: cpe:/o:linux:linux_kernel
+Architecture: aarch64_cortex-a53
+Installed-Size: 40925
+Description: Generic Routing Encapsulation support over IPv6
+
+Package: kmod-hwmon-core
+Version: 7.3.9-r1
+Depends: kernel=7.3.9~0d01819c1e555ed6e9cad9a3c03d6257-r1, kmod-i2c-core
+Provides: kmod-hwmon-core-any
+Source: feeds/base/kernel/linux
+License: GPL-2.0-only
+Section: kernel
+CPE-ID: cpe:/o:linux:linux_kernel
+Architecture: aarch64_cortex-a53
+Installed-Size: 1
+Description: Kernel modules for hardware monitoring
+
+Package: kmod-hwmon-emc2305
+Version: 7.3.9-r1
+Depends: kernel=7.3.9~0d01819c1e555ed6e9cad9a3c03d6257-r1, kmod-hwmon-core, kmod-i2c-core, kmod-regmap-i2c
+Provides: kmod-hwmon-emc2305-any
+Source: feeds/base/kernel/linux
+License: GPL-2.0-only
+Section: kernel
+CPE-ID: cpe:/o:linux:linux_kernel
+Architecture: aarch64_cortex-a53
+Installed-Size: 12139
+Description: Kernel module for Microchip EMC2301/EMC2302/EMC2303/EMC2305 fan controllers
+
+Package: kmod-i2c-core
+Version: 7.3.9-r1
+Depends: kernel=7.3.9~0d01819c1e555ed6e9cad9a3c03d6257-r1
+Provides: kmod-i2c-core-any
+Source: feeds/base/kernel/linux
+License: GPL-2.0-only
+Section: kernel
+CPE-ID: cpe:/o:linux:linux_kernel
+Architecture: aarch64_cortex-a53
+Installed-Size: 44
+Description: Kernel modules for I2C support
+
+Package: kmod-ifb
+Version: 7.3.9-r1
+Depends: kernel=7.3.9~0d01819c1e555ed6e9cad9a3c03d6257-r1
+Provides: kmod-ifb-any
+Source: feeds/base/kernel/linux
+License: GPL-2.0-only
+Section: kernel
+CPE-ID: cpe:/o:linux:linux_kernel
+Architecture: aarch64_cortex-a53
+Installed-Size: 11910
+Description: The Intermediate Functional Block
+
+Package: kmod-ip6-tunnel
+Version: 7.3.9-r1
+Depends: kernel=7.3.9~0d01819c1e555ed6e9cad9a3c03d6257-r1, kmod-iptunnel6
+Provides: kmod-ip6-tunnel-any
+Source: feeds/base/kernel/linux
+License: GPL-2.0-only
+Section: kernel
+CPE-ID: cpe:/o:linux:linux_kernel
+Architecture: aarch64_cortex-a53
+Installed-Size: 48745
+Description: Kernel modules for IPv6-in-IPv6 and IPv4-in-IPv6 tunnelling
+
+Package: kmod-ipt-conntrack
+Version: 7.3.9-r1
+Depends: kernel=7.3.9~0d01819c1e555ed6e9cad9a3c03d6257-r1, kmod-ipt-core, kmod-nf-conntrack
+Provides: kmod-ipt-conntrack-any
+Source: feeds/base/kernel/linux
+License: GPL-2.0-only
+Section: kernel
+CPE-ID: cpe:/o:linux:linux_kernel
+Architecture: aarch64_cortex-a53
+Installed-Size: 11981
+Description: Netfilter (IPv4) kernel modules for connection tracking Includes: - conntrack - defrag - iptables_raw - NOTRACK - state
+
+Package: kmod-ipt-conntrack-extra
+Version: 7.3.9-r1
+Depends: kernel=7.3.9~0d01819c1e555ed6e9cad9a3c03d6257-r1, kmod-ipt-conntrack, kmod-ipt-core, kmod-nf-conncount
+Provides: kmod-ipt-conntrack-extra-any
+Source: feeds/base/kernel/linux
+License: GPL-2.0-only
+Section: kernel
+CPE-ID: cpe:/o:linux:linux_kernel
+Architecture: aarch64_cortex-a53
+Installed-Size: 44709
+Description: Netfilter (IPv4) extra kernel modules for connection tracking Includes: - connbytes - connmark/CONNMARK - conntrack - helper - recent
+
+Package: kmod-ipt-core
+Version: 7.3.9-r1
+Depends: kernel=7.3.9~0d01819c1e555ed6e9cad9a3c03d6257-r1, kmod-nf-ipt, kmod-nf-log, kmod-nf-reject, kmod-nf-xtables
+Provides: kmod-ipt-core-any
+Source: feeds/base/kernel/linux
+License: GPL-2.0-only
+Section: kernel
+CPE-ID: cpe:/o:linux:linux_kernel
+Architecture: aarch64_cortex-a53
+Installed-Size: 59942
+Description: Netfilter core kernel modules Includes: - comment - limit - LOG - mac - multiport - REJECT - TCPMSS
+
+Package: kmod-iptunnel
+Version: 7.3.9-r1
+Depends: kernel=7.3.9~0d01819c1e555ed6e9cad9a3c03d6257-r1
+Provides: kmod-iptunnel-any
+Source: feeds/base/kernel/linux
+License: GPL-2.0-only
+Section: kernel
+CPE-ID: cpe:/o:linux:linux_kernel
+Architecture: aarch64_cortex-a53
+Installed-Size: 30677
+Description: Kernel module for generic IP tunnel support
+
+Package: kmod-iptunnel6
+Version: 7.3.9-r1
+Depends: kernel=7.3.9~0d01819c1e555ed6e9cad9a3c03d6257-r1
+Provides: kmod-iptunnel6-any
+Source: feeds/base/kernel/linux
+License: GPL-2.0-only
+Section: kernel
+CPE-ID: cpe:/o:linux:linux_kernel
+Architecture: aarch64_cortex-a53
+Installed-Size: 7922
+Description: Kernel modules for IPv6 tunneling
+
+Package: kmod-leds-gpio
+Version: 7.3.9-r1
+Depends: kernel=7.3.9~0d01819c1e555ed6e9cad9a3c03d6257-r1
+Provides: kmod-leds-gpio-any
+Source: feeds/base/kernel/linux
+License: GPL-2.0-only
+Section: kernel
+CPE-ID: cpe:/o:linux:linux_kernel
+Architecture: aarch64_cortex-a53
+Installed-Size: 9663
+Description: Kernel module for LEDs on GPIO lines
+
+Package: kmod-lib-crc-ccitt
+Version: 7.3.9-r1
+Depends: kernel=7.3.9~0d01819c1e555ed6e9cad9a3c03d6257-r1
+Provides: kmod-lib-crc-ccitt-any
+Source: feeds/base/kernel/linux
+License: GPL-2.0-only
+Section: kernel
+CPE-ID: cpe:/o:linux:linux_kernel
+Architecture: aarch64_cortex-a53
+Installed-Size: 3775
+Description: Kernel module for CRC-CCITT support
+
+Package: kmod-lib-crc16
+Version: 7.3.9-r1
+Depends: kernel=7.3.9~0d01819c1e555ed6e9cad9a3c03d6257-r1
+Provides: kmod-lib-crc16-any
+Source: feeds/base/kernel/linux
+License: GPL-2.0-only
+Section: kernel
+CPE-ID: cpe:/o:linux:linux_kernel
+Architecture: aarch64_cortex-a53
+Installed-Size: 67
+Description: Kernel module for CRC16 support
+
+Package: kmod-lib-textsearch
+Version: 7.3.9-r1
+Depends: kernel=7.3.9~0d01819c1e555ed6e9cad9a3c03d6257-r1
+Provides: kmod-lib-textsearch-any
+Source: feeds/base/kernel/linux
+License: GPL-2.0-only
+Section: kernel
+CPE-ID: cpe:/o:linux:linux_kernel
+Architecture: aarch64_cortex-a53
+Installed-Size: 19112
+Description: Textsearch support
+
+Package: kmod-mac80211
+Version: 7.3.9.7.2-r22
+Depends: kernel=7.3.9~0d01819c1e555ed6e9cad9a3c03d6257-r1, kmod-cfg80211, kmod-crypto-ccm, kmod-crypto-cmac, kmod-crypto-gcm
+Provides: kmod-mac80211-any
+Source: feeds/base/kernel/mac80211
+License: GPL-2.0-only
+Section: kernel
+URL: https://wireless.wiki.kernel.org/
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: aarch64_cortex-a53
+Installed-Size: 1204607
+Description: Generic IEEE 802.11 Networking Stack (mac80211)
+
+Package: kmod-mhi-bus
+Version: 7.3.9-r1
+Depends: kernel=7.3.9~0d01819c1e555ed6e9cad9a3c03d6257-r1
+Provides: kmod-mhi-bus-any
+Source: feeds/base/kernel/linux
+License: GPL-2.0-only
+Section: kernel
+CPE-ID: cpe:/o:linux:linux_kernel
+Architecture: aarch64_cortex-a53
+Installed-Size: 100525
+Description: Kernel module for the Qualcomm MHI bus.
+
+Package: kmod-nat46
+Version: 7.3.9.2025.11.04~adb2f72e-r1
+Depends: kernel=7.3.9~0d01819c1e555ed6e9cad9a3c03d6257-r1, kmod-nf-conntrack
+Provides: kmod-nat46-any
+Source: feeds/base/kernel/nat46
+License: GPL-2.0
+Section: kernel
+Maintainer: Hans Dedecker <dedeckeh@gmail.com>
+Architecture: aarch64_cortex-a53
+Installed-Size: 43434
+Description: Stateless NAT46 translation kernel module
+
+Package: kmod-nf-conncount
+Version: 7.3.9-r1
+Depends: kernel=7.3.9~0d01819c1e555ed6e9cad9a3c03d6257-r1, kmod-nf-conntrack
+Provides: kmod-nf-conncount-any
+Source: feeds/base/kernel/linux
+License: GPL-2.0-only
+Section: kernel
+CPE-ID: cpe:/o:linux:linux_kernel
+Architecture: aarch64_cortex-a53
+Installed-Size: 17060
+Description: Netfilter conncount support
+
+Package: kmod-nf-conntrack
+Version: 7.3.9-r1
+Depends: kernel=7.3.9~0d01819c1e555ed6e9cad9a3c03d6257-r1
+Provides: kmod-nf-conntrack-any
+Source: feeds/base/kernel/linux
+License: GPL-2.0-only
+Section: kernel
+CPE-ID: cpe:/o:linux:linux_kernel
+Architecture: aarch64_cortex-a53
+Installed-Size: 187989
+Description: Netfilter connection tracking
+
+Package: kmod-nf-conntrack-netlink
+Version: 7.3.9-r1
+Depends: kernel=7.3.9~0d01819c1e555ed6e9cad9a3c03d6257-r1, kmod-nf-conntrack, kmod-nfnetlink
+Provides: kmod-nf-conntrack-netlink-any
+Source: feeds/base/kernel/linux
+License: GPL-2.0-only
+Section: kernel
+CPE-ID: cpe:/o:linux:linux_kernel
+Architecture: aarch64_cortex-a53
+Installed-Size: 45812
+Description: Kernel modules support for a netlink-based connection tracking userspace interface
+
+Package: kmod-nf-flow
+Version: 7.3.9-r1
+Depends: kernel=7.3.9~0d01819c1e555ed6e9cad9a3c03d6257-r1, kmod-nf-conntrack, kmod-nft-core
+Provides: kmod-nf-flow-any
+Source: feeds/base/kernel/linux
+License: GPL-2.0-only
+Section: kernel
+CPE-ID: cpe:/o:linux:linux_kernel
+Architecture: aarch64_cortex-a53
+Installed-Size: 57321
+Description: Netfilter flowtable support
+
+Package: kmod-nf-ipt
+Version: 7.3.9-r1
+Depends: kernel=7.3.9~0d01819c1e555ed6e9cad9a3c03d6257-r1, kmod-nf-xtables
+Provides: kmod-nf-ipt-any
+Source: feeds/base/kernel/linux
+License: GPL-2.0-only
+Section: kernel
+CPE-ID: cpe:/o:linux:linux_kernel
+Architecture: aarch64_cortex-a53
+Installed-Size: 21664
+Description: Iptables core
+
+Package: kmod-nf-log
+Version: 7.3.9-r1
+Depends: kernel=7.3.9~0d01819c1e555ed6e9cad9a3c03d6257-r1
+Provides: kmod-nf-log-any
+Source: feeds/base/kernel/linux
+License: GPL-2.0-only
+Section: kernel
+CPE-ID: cpe:/o:linux:linux_kernel
+Architecture: aarch64_cortex-a53
+Installed-Size: 25232
+Description: Netfilter Logging
+
+Package: kmod-nf-nat
+Version: 7.3.9-r1
+Depends: kernel=7.3.9~0d01819c1e555ed6e9cad9a3c03d6257-r1, kmod-nf-conntrack
+Provides: kmod-nf-nat-any
+Source: feeds/base/kernel/linux
+License: GPL-2.0-only
+Section: kernel
+CPE-ID: cpe:/o:linux:linux_kernel
+Architecture: aarch64_cortex-a53
+Installed-Size: 44810
+Description: Netfilter NAT
+
+Package: kmod-nf-reject
+Version: 7.3.9-r1
+Depends: kernel=7.3.9~0d01819c1e555ed6e9cad9a3c03d6257-r1
+Provides: kmod-nf-reject-any
+Source: feeds/base/kernel/linux
+License: GPL-2.0-only
+Section: kernel
+CPE-ID: cpe:/o:linux:linux_kernel
+Architecture: aarch64_cortex-a53
+Installed-Size: 8981
+Description: Netfilter IPv4 reject support
+
+Package: kmod-nf-reject6
+Version: 7.3.9-r1
+Depends: kernel=7.3.9~0d01819c1e555ed6e9cad9a3c03d6257-r1
+Provides: kmod-nf-reject6-any
+Source: feeds/base/kernel/linux
+License: GPL-2.0-only
+Section: kernel
+CPE-ID: cpe:/o:linux:linux_kernel
+Architecture: aarch64_cortex-a53
+Installed-Size: 9758
+Description: Netfilter IPv6 reject support
+
+Package: kmod-nf-xtables
+Version: 7.3.9-r1
+Depends: kernel=7.3.9~0d01819c1e555ed6e9cad9a3c03d6257-r1
+Provides: kmod-nf-xtables-any
+Source: feeds/base/kernel/linux
+License: GPL-2.0-only
+Section: kernel
+CPE-ID: cpe:/o:linux:linux_kernel
+Architecture: aarch64_cortex-a53
+Installed-Size: 57228
+Description: Netfilter Xtables support
+
+Package: kmod-nfnetlink
+Version: 7.3.9-r1
+Depends: kernel=7.3.9~0d01819c1e555ed6e9cad9a3c03d6257-r1
+Provides: kmod-nfnetlink-any
+Source: feeds/base/kernel/linux
+License: GPL-2.0-only
+Section: kernel
+CPE-ID: cpe:/o:linux:linux_kernel
+Architecture: aarch64_cortex-a53
+Installed-Size: 1
+Description: Kernel modules support for a netlink-based userspace interface
+
+Package: kmod-nft-bridge
+Version: 7.3.9-r1
+Depends: kernel=7.3.9~0d01819c1e555ed6e9cad9a3c03d6257-r1, kmod-nft-core
+Provides: kmod-nft-bridge-any
+Source: feeds/base/kernel/linux
+License: GPL-2.0-only
+Section: kernel
+CPE-ID: cpe:/o:linux:linux_kernel
+Architecture: aarch64_cortex-a53
+Installed-Size: 23328
+Description: Netfilter nf_tables bridge table support
+
+Package: kmod-nft-core
+Version: 7.3.9-r1
+Depends: kernel=7.3.9~0d01819c1e555ed6e9cad9a3c03d6257-r1, kmod-nf-log, kmod-nf-nat, kmod-nf-reject, kmod-nf-reject6, kmod-nfnetlink
+Provides: kmod-nft-core-any
+Source: feeds/base/kernel/linux
+License: GPL-2.0-only
+Section: kernel
+CPE-ID: cpe:/o:linux:linux_kernel
+Architecture: aarch64_cortex-a53
+Installed-Size: 407892
+Description: Kernel module support for nftables
+
+Package: kmod-nft-fib
+Version: 7.3.9-r1
+Depends: kernel=7.3.9~0d01819c1e555ed6e9cad9a3c03d6257-r1, kmod-nft-core
+Provides: kmod-nft-fib-any
+Source: feeds/base/kernel/linux
+License: GPL-2.0-only
+Section: kernel
+CPE-ID: cpe:/o:linux:linux_kernel
+Architecture: aarch64_cortex-a53
+Installed-Size: 27077
+Description: Netfilter nf_tables fib support
+
+Package: kmod-nft-nat
+Version: 7.3.9-r1
+Depends: kernel=7.3.9~0d01819c1e555ed6e9cad9a3c03d6257-r1, kmod-nf-nat, kmod-nft-core
+Provides: kmod-nft-nat-any
+Source: feeds/base/kernel/linux
+License: GPL-2.0-only
+Section: kernel
+CPE-ID: cpe:/o:linux:linux_kernel
+Architecture: aarch64_cortex-a53
+Installed-Size: 21135
+Description: Netfilter nf_tables NAT support
+
+Package: kmod-nft-offload
+Version: 7.3.9-r1
+Depends: kernel=7.3.9~0d01819c1e555ed6e9cad9a3c03d6257-r1, kmod-nf-flow, kmod-nft-nat
+Provides: kmod-nft-offload-any
+Source: feeds/base/kernel/linux
+License: GPL-2.0-only
+Section: kernel
+CPE-ID: cpe:/o:linux:linux_kernel
+Architecture: aarch64_cortex-a53
+Installed-Size: 13127
+Description: Netfilter nf_tables routing/NAT offload support
+
+Package: kmod-nls-base
+Version: 7.3.9-r1
+Depends: kernel=7.3.9~0d01819c1e555ed6e9cad9a3c03d6257-r1
+Provides: kmod-nls-base-any
+Source: feeds/base/kernel/linux
+License: GPL-2.0-only
+Section: kernel
+CPE-ID: cpe:/o:linux:linux_kernel
+Architecture: aarch64_cortex-a53
+Installed-Size: 1
+Description: Kernel module for NLS (Native Language Support)
+
+Package: kmod-nss-wifi-drv
+Version: 7.3.9-r1
+Depends: kernel=7.3.9~0d01819c1e555ed6e9cad9a3c03d6257-r1, kmod-nft-bridge, nss-firmware
+Provides: kmod-nss-wifi-drv-any
+Source: feeds/base/kernel/nss-wifi-drv
+License: GPL-2.0-only
+Section: kernel
+Architecture: aarch64_cortex-a53
+Installed-Size: 212500
+Description: Boots the NSS firmware and speaks its message protocol, so the Wi-Fi data plane runs on the NSS cores instead of the host. Carries only what a Wi-Fi offload needs: the wired ports belong to qca_edma and qca_ppe. The module does not autoload: the nss-wifi service loads it and boots a core when nss-wifi.general.offload is 1, the default. The wired ports never depend on it. nss-wifi.general.firmware picks the firmware line, 12.5 by default or 11.4 for 802.11s mesh.
+
+Package: kmod-ppp
+Version: 7.3.9-r1
+Depends: kernel=7.3.9~0d01819c1e555ed6e9cad9a3c03d6257-r1, kmod-lib-crc-ccitt, kmod-slhc
+Provides: kmod-ppp-any
+Source: feeds/base/kernel/linux
+License: GPL-2.0-only
+Section: kernel
+CPE-ID: cpe:/o:linux:linux_kernel
+Architecture: aarch64_cortex-a53
+Installed-Size: 79711
+Description: Kernel modules for PPP support
+
+Package: kmod-pppoe
+Version: 7.3.9-r1
+Depends: kernel=7.3.9~0d01819c1e555ed6e9cad9a3c03d6257-r1, kmod-ppp, kmod-pppox
+Provides: kmod-pppoe-any
+Source: feeds/base/kernel/linux
+License: GPL-2.0-only
+Section: kernel
+CPE-ID: cpe:/o:linux:linux_kernel
+Architecture: aarch64_cortex-a53
+Installed-Size: 23559
+Description: Kernel module for PPPoE (PPP over Ethernet) support
+
+Package: kmod-pppox
+Version: 7.3.9-r1
+Depends: kernel=7.3.9~0d01819c1e555ed6e9cad9a3c03d6257-r1, kmod-ppp
+Provides: kmod-pppox-any
+Source: feeds/base/kernel/linux
+License: GPL-2.0-only
+Section: kernel
+CPE-ID: cpe:/o:linux:linux_kernel
+Architecture: aarch64_cortex-a53
+Installed-Size: 7644
+Description: Kernel helper module for PPPoE and PPTP support
+
+Package: kmod-qcom-qmi-helpers
+Version: 7.3.9.7.2-r22
+Depends: kernel=7.3.9~0d01819c1e555ed6e9cad9a3c03d6257-r1
+Provides: kmod-qcom-qmi-helpers-any
+Source: feeds/base/kernel/mac80211
+License: GPL-2.0-only
+Section: kernel
+URL: https://wireless.wiki.kernel.org/
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: aarch64_cortex-a53
+Installed-Size: 22342
+Description: Qualcomm QMI backports helpers
+
+Package: kmod-qrtr
+Version: 7.3.9-r1
+Depends: kernel=7.3.9~0d01819c1e555ed6e9cad9a3c03d6257-r1
+Provides: kmod-qrtr-any
+Source: feeds/base/kernel/linux
+License: GPL-2.0-only
+Section: kernel
+CPE-ID: cpe:/o:linux:linux_kernel
+Architecture: aarch64_cortex-a53
+Installed-Size: 38548
+Description: Qualcomm IPC Router support
+
+Package: kmod-qrtr-mhi
+Version: 7.3.9-r1
+Depends: kernel=7.3.9~0d01819c1e555ed6e9cad9a3c03d6257-r1, kmod-mhi-bus, kmod-qrtr
+Provides: kmod-qrtr-mhi-any
+Source: feeds/base/kernel/linux
+License: GPL-2.0-only
+Section: kernel
+CPE-ID: cpe:/o:linux:linux_kernel
+Architecture: aarch64_cortex-a53
+Installed-Size: 7240
+Description: MHI IPC Router channels
+
+Package: kmod-qrtr-smd
+Version: 7.3.9-r1
+Depends: kernel=7.3.9~0d01819c1e555ed6e9cad9a3c03d6257-r1, kmod-qrtr
+Provides: kmod-qrtr-smd-any
+Source: feeds/base/kernel/linux
+License: GPL-2.0-only
+Section: kernel
+CPE-ID: cpe:/o:linux:linux_kernel
+Architecture: aarch64_cortex-a53
+Installed-Size: 5360
+Description: SMD IPC Router channels
+
+Package: kmod-regmap-core
+Version: 7.3.9-r1
+Depends: kernel=7.3.9~0d01819c1e555ed6e9cad9a3c03d6257-r1
+Provides: kmod-regmap-core-any
+Source: feeds/base/kernel/linux
+License: GPL-2.0-only
+Section: kernel
+CPE-ID: cpe:/o:linux:linux_kernel
+Architecture: aarch64_cortex-a53
+Installed-Size: 1
+Description: Generic register map support
+
+Package: kmod-regmap-i2c
+Version: 7.3.9-r1
+Depends: kernel=7.3.9~0d01819c1e555ed6e9cad9a3c03d6257-r1, kmod-i2c-core, kmod-regmap-core
+Provides: kmod-regmap-i2c-any
+Source: feeds/base/kernel/linux
+License: GPL-2.0-only
+Section: kernel
+CPE-ID: cpe:/o:linux:linux_kernel
+Architecture: aarch64_cortex-a53
+Installed-Size: 1
+Description: I2C register map support
+
+Package: kmod-sched
+Version: 7.3.9-r1
+Depends: kernel=7.3.9~0d01819c1e555ed6e9cad9a3c03d6257-r1, kmod-lib-textsearch, kmod-sched-act-pedit, kmod-sched-core, kmod-sched-ets, kmod-sched-gred
+Provides: kmod-sched-any
+Source: feeds/base/kernel/linux
+License: GPL-2.0-only
+Section: kernel
+CPE-ID: cpe:/o:linux:linux_kernel
+Architecture: aarch64_cortex-a53
+Installed-Size: 141301
+Description: Extra kernel schedulers modules for IP traffic
+
+Package: kmod-sched-act-pedit
+Version: 7.3.9-r1
+Depends: kernel=7.3.9~0d01819c1e555ed6e9cad9a3c03d6257-r1, kmod-sched-core
+Provides: kmod-sched-act-pedit-any
+Source: feeds/base/kernel/linux
+License: GPL-2.0-only
+Section: kernel
+CPE-ID: cpe:/o:linux:linux_kernel
+Architecture: aarch64_cortex-a53
+Installed-Size: 18113
+Description: Allows to configure rules to rewrite header fields, such as the DSCP.
+
+Package: kmod-sched-act-police
+Version: 7.3.9-r1
+Depends: kernel=7.3.9~0d01819c1e555ed6e9cad9a3c03d6257-r1, kmod-sched-core
+Provides: kmod-sched-act-police-any
+Source: feeds/base/kernel/linux
+License: GPL-2.0-only
+Section: kernel
+CPE-ID: cpe:/o:linux:linux_kernel
+Architecture: aarch64_cortex-a53
+Installed-Size: 13860
+Description: Traffic Policing
+
+Package: kmod-sched-act-vlan
+Version: 7.3.9-r1
+Depends: kernel=7.3.9~0d01819c1e555ed6e9cad9a3c03d6257-r1, kmod-sched-core
+Provides: kmod-sched-act-vlan-any
+Source: feeds/base/kernel/linux
+License: GPL-2.0-only
+Section: kernel
+CPE-ID: cpe:/o:linux:linux_kernel
+Architecture: aarch64_cortex-a53
+Installed-Size: 12518
+Description: Allows to configure rules to push or pop vlan headers.
+
+Package: kmod-sched-cake
+Version: 7.3.9-r1
+Depends: kernel=7.3.9~0d01819c1e555ed6e9cad9a3c03d6257-r1, kmod-sched-core
+Provides: kmod-sched-cake-any
+Source: feeds/base/kernel/linux
+License: GPL-2.0-only
+Section: kernel
+CPE-ID: cpe:/o:linux:linux_kernel
+Architecture: aarch64_cortex-a53
+Installed-Size: 45370
+Description: Common Applications Kept Enhanced fq_codel/blue derived shaper
+
+Package: kmod-sched-core
+Version: 7.3.9-r1
+Depends: kernel=7.3.9~0d01819c1e555ed6e9cad9a3c03d6257-r1
+Provides: kmod-sched-core-any
+Source: feeds/base/kernel/linux
+License: GPL-2.0-only
+Section: kernel
+CPE-ID: cpe:/o:linux:linux_kernel
+Architecture: aarch64_cortex-a53
+Installed-Size: 240091
+Description: Core kernel scheduler support for IP traffic
+
+Package: kmod-sched-ets
+Version: 7.3.9-r1
+Depends: kernel=7.3.9~0d01819c1e555ed6e9cad9a3c03d6257-r1, kmod-sched-core
+Provides: kmod-sched-ets-any
+Source: feeds/base/kernel/linux
+License: GPL-2.0-only
+Section: kernel
+CPE-ID: cpe:/o:linux:linux_kernel
+Architecture: aarch64_cortex-a53
+Installed-Size: 20399
+Description: Strict priority and weighted round-robin bands, offloadable to a switch.
+
+Package: kmod-sched-flower
+Version: 7.3.9-r1
+Depends: kernel=7.3.9~0d01819c1e555ed6e9cad9a3c03d6257-r1, kmod-sched-core
+Provides: kmod-sched-flower-any
+Source: feeds/base/kernel/linux
+License: GPL-2.0-only
+Section: kernel
+CPE-ID: cpe:/o:linux:linux_kernel
+Architecture: aarch64_cortex-a53
+Installed-Size: 65192
+Description: Allows to classify packets based on a configurable combination of packet keys and masks.
+
+Package: kmod-sched-gred
+Version: 7.3.9-r1
+Depends: kernel=7.3.9~0d01819c1e555ed6e9cad9a3c03d6257-r1, kmod-sched-core
+Provides: kmod-sched-gred-any
+Source: feeds/base/kernel/linux
+License: GPL-2.0-only
+Section: kernel
+CPE-ID: cpe:/o:linux:linux_kernel
+Architecture: aarch64_cortex-a53
+Installed-Size: 20162
+Description: RED with up to sixteen drop precedences, offloadable to a switch.
+
+Package: kmod-sched-mqprio
+Version: 7.3.9-r1
+Depends: kernel=7.3.9~0d01819c1e555ed6e9cad9a3c03d6257-r1, kmod-sched-core, kmod-sched-mqprio-common
+Provides: kmod-sched-mqprio-any
+Source: feeds/base/kernel/linux
+License: GPL-2.0-only
+Section: kernel
+CPE-ID: cpe:/o:linux:linux_kernel
+Architecture: aarch64_cortex-a53
+Installed-Size: 15472
+Description: This scheduler allows QOS to be offloaded on NICs that have support for offloading QOS schedulers.
+
+Package: kmod-sched-mqprio-common
+Version: 7.3.9-r1
+Depends: kernel=7.3.9~0d01819c1e555ed6e9cad9a3c03d6257-r1
+Provides: kmod-sched-mqprio-common-any
+Source: feeds/base/kernel/linux
+License: GPL-2.0-only
+Section: kernel
+CPE-ID: cpe:/o:linux:linux_kernel
+Architecture: aarch64_cortex-a53
+Installed-Size: 5653
+Description: Common library for manipulating mqprio queue configurations
+
+Package: kmod-sched-prio
+Version: 7.3.9-r1
+Depends: kernel=7.3.9~0d01819c1e555ed6e9cad9a3c03d6257-r1, kmod-sched-core
+Provides: kmod-sched-prio-any
+Source: feeds/base/kernel/linux
+License: GPL-2.0-only
+Section: kernel
+CPE-ID: cpe:/o:linux:linux_kernel
+Architecture: aarch64_cortex-a53
+Installed-Size: 13050
+Description: PRIO algorithm Configuration
+
+Package: kmod-sched-red
+Version: 7.3.9-r1
+Depends: kernel=7.3.9~0d01819c1e555ed6e9cad9a3c03d6257-r1, kmod-sched-core
+Provides: kmod-sched-red-any
+Source: feeds/base/kernel/linux
+License: GPL-2.0-only
+Section: kernel
+CPE-ID: cpe:/o:linux:linux_kernel
+Architecture: aarch64_cortex-a53
+Installed-Size: 16743
+Description: Random Early Detection (RED) algorithm Configuration
+
+Package: kmod-slhc
+Version: 7.3.9-r1
+Depends: kernel=7.3.9~0d01819c1e555ed6e9cad9a3c03d6257-r1
+Provides: kmod-slhc-any
+Source: feeds/base/kernel/linux
+License: GPL-2.0-only
+Section: kernel
+CPE-ID: cpe:/o:linux:linux_kernel
+Architecture: aarch64_cortex-a53
+Installed-Size: 8723
+Description: Serial Line Header Compression
+
+Package: kmod-tls
+Version: 7.3.9-r1
+Depends: kernel=7.3.9~0d01819c1e555ed6e9cad9a3c03d6257-r1
+Provides: kmod-tls-any
+Source: feeds/base/kernel/linux
+License: GPL-2.0-only
+Section: kernel
+CPE-ID: cpe:/o:linux:linux_kernel
+Architecture: aarch64_cortex-a53
+Installed-Size: 103297
+Description: Kernel module for in-kernel TLS protocol support and hw offload (to supported interfaces). This allows symmetric encryption handling of the TLS protocol to be done in-kernel and it's HW offload when available.
+
+Package: kmod-tun
+Version: 7.3.9-r1
+Depends: kernel=7.3.9~0d01819c1e555ed6e9cad9a3c03d6257-r1
+Provides: kmod-tun-any
+Source: feeds/base/kernel/linux
+License: GPL-2.0-only
+Section: kernel
+CPE-ID: cpe:/o:linux:linux_kernel
+Architecture: aarch64_cortex-a53
+Installed-Size: 78748
+Description: Kernel support for the TUN/TAP tunneling device
+
+Package: kmod-udptunnel4
+Version: 7.3.9-r1
+Depends: kernel=7.3.9~0d01819c1e555ed6e9cad9a3c03d6257-r1
+Provides: kmod-udptunnel4-any
+Source: feeds/base/kernel/linux
+License: GPL-2.0-only
+Section: kernel
+CPE-ID: cpe:/o:linux:linux_kernel
+Architecture: aarch64_cortex-a53
+Installed-Size: 26185
+Description: IPv4 UDP tunneling support
+
+Package: kmod-udptunnel6
+Version: 7.3.9-r1
+Depends: kernel=7.3.9~0d01819c1e555ed6e9cad9a3c03d6257-r1
+Provides: kmod-udptunnel6-any
+Source: feeds/base/kernel/linux
+License: GPL-2.0-only
+Section: kernel
+CPE-ID: cpe:/o:linux:linux_kernel
+Architecture: aarch64_cortex-a53
+Installed-Size: 7897
+Description: IPv6 UDP tunneling support
+
+Package: kmod-usb-common
+Version: 7.3.9-r1
+Depends: kernel=7.3.9~0d01819c1e555ed6e9cad9a3c03d6257-r1
+Provides: kmod-usb-common-any
+Source: feeds/base/kernel/linux
+License: GPL-2.0-only
+Section: kernel
+CPE-ID: cpe:/o:linux:linux_kernel
+Architecture: aarch64_cortex-a53
+Installed-Size: 74
+Description: USB common
+
+Package: kmod-usb-core
+Version: 7.3.9-r1
+Depends: kernel=7.3.9~0d01819c1e555ed6e9cad9a3c03d6257-r1, kmod-nls-base, kmod-usb-common
+Provides: kmod-usb-core-any
+Source: feeds/base/kernel/linux
+License: GPL-2.0-only
+Section: kernel
+CPE-ID: cpe:/o:linux:linux_kernel
+Architecture: aarch64_cortex-a53
+Installed-Size: 67
+Description: Kernel support for USB
+
+Package: kmod-usb-dwc3
+Version: 7.3.9-r1
+Depends: kernel=7.3.9~0d01819c1e555ed6e9cad9a3c03d6257-r1, kmod-usb-core, kmod-usb-roles
+Provides: kmod-usb-dwc3-any
+Source: feeds/base/kernel/linux
+License: GPL-2.0-only
+Section: kernel
+CPE-ID: cpe:/o:linux:linux_kernel
+Architecture: aarch64_cortex-a53
+Installed-Size: 90051
+Description: This driver provides support for the Dual Role SuperSpeed USB Controller based on the Synopsys DesignWare USB3 IP Core
+
+Package: kmod-usb-dwc3-qcom
+Version: 7.3.9-r1
+Depends: kernel=7.3.9~0d01819c1e555ed6e9cad9a3c03d6257-r1, kmod-usb-core, kmod-usb-dwc3
+Provides: kmod-usb-dwc3-qcom-any
+Source: feeds/base/kernel/linux
+License: GPL-2.0-only
+Section: kernel
+CPE-ID: cpe:/o:linux:linux_kernel
+Architecture: aarch64_cortex-a53
+Installed-Size: 38575
+Description: Some Qualcomm SoCs use DesignWare Core IP for USB2/3 functionality. This driver also handles Qscratch wrapper which is needed for peripheral mode support.
+
+Package: kmod-usb-roles
+Version: 7.3.9-r1
+Depends: kernel=7.3.9~0d01819c1e555ed6e9cad9a3c03d6257-r1
+Provides: kmod-usb-roles-any
+Source: feeds/base/kernel/linux
+License: GPL-2.0-only
+Section: kernel
+CPE-ID: cpe:/o:linux:linux_kernel
+Architecture: aarch64_cortex-a53
+Installed-Size: 14852
+Description: Support for USB Role Switch
+
+Package: kmod-usb-xhci-hcd
+Version: 7.3.9-r1
+Depends: kernel=7.3.9~0d01819c1e555ed6e9cad9a3c03d6257-r1, kmod-usb-core
+Provides: kmod-usb-xhci-hcd-any
+Source: feeds/base/kernel/linux
+License: GPL-2.0-only
+Section: kernel
+CPE-ID: cpe:/o:linux:linux_kernel
+Architecture: aarch64_cortex-a53
+Installed-Size: 229307
+Description: The eXtensible Host Controller Interface (xHCI) is standard for USB 3.0 "SuperSpeed" host controller hardware.
+
+Package: kmod-usb3
+Version: 7.3.9-r1
+Depends: kernel=7.3.9~0d01819c1e555ed6e9cad9a3c03d6257-r1, kmod-usb-core, kmod-usb-xhci-hcd
+Provides: kmod-usb3-any
+Source: feeds/base/kernel/linux
+License: GPL-2.0-only
+Section: kernel
+CPE-ID: cpe:/o:linux:linux_kernel
+Architecture: aarch64_cortex-a53
+Installed-Size: 37269
+Description: Kernel support for USB3 (XHCI) controllers
+
+Package: kmod-wireguard
+Version: 7.3.9-r1
+Depends: kernel=7.3.9~0d01819c1e555ed6e9cad9a3c03d6257-r1, kmod-crypto-lib-chacha20poly1305, kmod-crypto-lib-curve25519, kmod-udptunnel4, kmod-udptunnel6
+Provides: kmod-wireguard-any
+Source: feeds/base/kernel/linux
+License: GPL-2.0-only
+Section: kernel
+CPE-ID: cpe:/o:linux:linux_kernel
+Architecture: aarch64_cortex-a53
+Installed-Size: 94515
+Description: WireGuard is a novel VPN that runs inside the Linux Kernel and utilizes state-of-the-art cryptography. It aims to be faster, simpler, leaner, and more useful than IPSec, while avoiding the massive headache. It intends to be considerably more performant than OpenVPN. WireGuard is designed as a general purpose VPN for running on embedded interfaces and super computers alike, fit for many different circumstances. It uses UDP.
+
+Package: libc
+Version: 1.2.6-r5
+Depends: libgcc1
+Provides: libc-any
+Source: feeds/base/libs/toolchain
+License: GPL-3.0-with-GCC-exception
+Section: libs
+URL: http://www.musl-libc.org/
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: aarch64_cortex-a53
+Installed-Size: 590904
+Description: C library
+
+Package: libgcc1
+Version: 15.3.0-r5
+Provides: libgcc, libgcc-any
+Source: feeds/base/libs/toolchain
+License: GPL-3.0-with-GCC-exception
+Section: libs
+URL: https://gcc.gnu.org/
+ABIVersion: 1
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: aarch64_cortex-a53
+Installed-Size: 131107
+Description: GCC support library
+
+Package: libpthread
+Version: 1.2.6-r5
+Depends: libgcc1
+Provides: libpthread-any
+Source: feeds/base/libs/toolchain
+License: GPL-3.0-with-GCC-exception
+Section: libs
+URL: http://www.musl-libc.org/
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: aarch64_cortex-a53
+Installed-Size: 1
+Description: POSIX thread library
+
+Package: librt
+Version: 1.2.6-r5
+Depends: libpthread
+Provides: librt-any
+Source: feeds/base/libs/toolchain
+License: GPL-3.0-with-GCC-exception
+Section: libs
+URL: http://www.musl-libc.org/
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: aarch64_cortex-a53
+Installed-Size: 1
+Description: POSIX.1b RealTime extension library
+
+Package: libxtables12
+Version: 1.8.10-r3
+Depends: libc
+Provides: libxtables, libxtables-any
+Source: feeds/base/network/utils/iptables
+License: GPL-2.0
+Section: libs
+URL: https://netfilter.org/
+ABIVersion: 12
+CPE-ID: cpe:/a:netfilter:iptables
+Architecture: aarch64_cortex-a53
+Installed-Size: 58276
+Description: IPv4/IPv6 firewall - shared xtables library
+
+Package: mtd
+Version: 30
+Depends: libc, libubox20261127
+Provides: mtd-any
+Source: feeds/base/system/mtd
+License: GPL-2.0+
+Section: utils
+Architecture: aarch64_cortex-a53
+Installed-Size: 27902
+Description: This package contains an utility useful to upgrade from other firmware or older OpenWrt releases.
+
+Package: procd-ujail
+Version: 2026.12.14~e9c33ebe-r1
+Depends: libblobmsg-json20261127, libc, libubox20261127, libubus20261123, libuci20250120, libudebug
+Provides: procd-ujail-any
+Source: feeds/base/system/procd
+License: GPL-2.0
+Section: base
+Maintainer: John Crispin <john@phrozen.org>
+Architecture: aarch64_cortex-a53
+Installed-Size: 201084
+Description: OpenWrt process jail helper
+
+Package: qca-ppe-qos
+Version: 3
+Depends: dcb, kmod-sched, kmod-sched-act-pedit, kmod-sched-act-police, kmod-sched-ets, kmod-sched-flower, kmod-sched-mqprio, kmod-sched-prio, libc, tc
+Provides: qca-ppe-qos-any
+Source: feeds/base/network/config/qca-ppe-qos
+License: GPL-2.0-only
+Section: net
+Maintainer: Julius Bairaktaris <julius@bairaktaris.de>
+Architecture: aarch64_cortex-a53
+Installed-Size: 28299
+Description: Configures the classifiers that pick a hardware egress queue on the Qualcomm PPE: per-port DSCP-to-priority maps (via dcb app) and the switch's small-packet priority, so latency-sensitive traffic is served past the bulk queue of a shaped port. Pairs with sqm-scripts' hw_ppe.qos, which owns the rates and the bulk queue depth, or ppe_cake.qos.
+
+Package: ubi-utils
+Version: 2.3.1-r1
+Depends: libc
+Provides: ubi-utils-any
+Source: feeds/base/utils/mtd-utils
+License: GPLv2
+Section: utils
+URL: http://www.linux-mtd.infradead.org/
+CPE-ID: cpe:/a:mtd-utils_project:mtd-utils
+Maintainer: John Crispin <john@phrozen.org>
+Architecture: aarch64_cortex-a53
+Installed-Size: 257153
+Description: Utilities for manipulating memory technology devices.
+
+Package: uboot-envtools
+Version: 2026.10-r8
+Depends: libc
+Provides: uboot-envtools-any
+Source: feeds/base/boot/uboot-tools
+License: GPL-2.0 GPL-2.0+
+Section: utils
+URL: https://docs.u-boot-project.org/en/latest/
+Architecture: aarch64_cortex-a53
+Installed-Size: 35692
+Description: This package includes tools to read and modify U-Boot bootloader environment.
+
